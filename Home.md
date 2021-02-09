@@ -2,6 +2,8 @@ En este trabajo de investigación realizado para el proyecto de final de máster
 
 La motivación a la hora de realizar la investigación mencionada anteriormente viene de la curiosidad a la hora de poner en práctica en un entorno real este tipo de prácticas. Dada la falta de documentación en este aspecto, ha surgido la pregunta mencionada anteriormente y las siguientes ¿Qué haría un hacker de verdad con un Rubber Ducky? ¿Cómo podría yo como hacker ético realizar una intrusión en una empresa usando el Rubber Ducky? ¿Qué técnicas o metodologías debería seguir para la realización de dicha intrusión? 
 
+
+
 **Configuración del Rubber Ducky**
 
 Para la creación de nuestro binario que ejecutará el usb rubber ducky, es necesario el encoder, este lo podemos encontrar en el siguiente link:
@@ -87,6 +89,17 @@ Mediante la observación se ha determinado que existen dos turnos. El primero es
 
 Mediante esta información se determinó el mejor momento para la realización de intrusión.
 
+
+La persona a cargo del departamento de administración se ha visto que accede con una funda de portátil, esto cambia totalmente el ataque, en principio se pensaba usar un keylogger para extraer alguna información de interés, sin embargo, el portátil estará conectado a la red, por lo que lo más inteligente es programar un wifi grabber, para extraer la información de las claves wifi y acceder dentro de la red de la empresa cuando no haya nadie desde fuera.
+
+
+**Creación de la estrategia **
+
+
+En primer lugar, se ha determinado que es necesario la utilización de dos Rubber Ducky, el primero con el keylogger y el segundo será con un script wifi grabber. Tal vez sea posible extraer las claves wifi y sea posible acceder a la red una vez no haya nadie dentro. Esto aumentará las posibilidades de éxito, 
+
+
+En segundo lugar, es necesario determinar la hora de entrada, después de realizar la investigación se ha determinado el mejor horario para acceder dentro de la empresa.
 
 
 
