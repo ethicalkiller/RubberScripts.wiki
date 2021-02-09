@@ -68,7 +68,25 @@ Básicamente lo que realiza este script es:
 La recolección de información se realizará dos días de mañana y dos por la tarde. La finalidad de esto es estudiar que turnos tienen, en que turno hay más personas dentro del sitio donde se encuentran los dispositivos y si se sigue algún tipo de rutina la cual se pueda aprovechar para acceder y realizar nuestra prueba. 
 
 
-Antes de empezar la planificación, se ha realizado un reconocimiento del sitio, para ello se ha dado una vuelta por la zona simulando ser una persona que sale a da un paseo, y se ha tomado una fotografía hacia un campo que hay justo en frente de la empresa.
+Antes de empezar la planificación, se ha realizado un reconocimiento del sitio, para ello se ha dado una vuelta por la zona simulando ser una persona que sale a da un paseo, y se ha tomado una fotografía hacia un campo que hay justo en frente de la empresa. En este, está lleno de árboles, por lo que será perfecto para la observación sin ser detectado con prismáticos.
+
+
+Se ha realizado una investigación en las redes sociales. Lo primero, antes de realizar una investigación de estas personas en sus rede sociales, ha sido la creación de redes sociales falsas, de esta manera podremos acceder a su perfil sin llamar la atención si interactuamos en algún post o ven que alguien les ha visto el perfil de LinkedIn. Se han detectado un total de 4 trabajadores en linkedlin.
+
+
+
+**Recolección de información de la empresa**
+
+
+
+A continuación, se mostrará de forma ordenada la información recolectada, la información que se va a exponer va a ser la más importante, ya que había más información, pero alguna irrelevante.
+               
+
+Mediante la observación se ha determinado que existen dos turnos. El primero es por la mañana a la tarde. A continuación, se ha determinado el número de trabajadores. Se han podido recolectar los horarios, los cuales no se van a publicar por motivos de confidencialidad.
+
+
+Mediante esta información se determinó el mejor momento para la realización de intrusión.
+
 
 
 
