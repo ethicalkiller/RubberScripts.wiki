@@ -113,7 +113,7 @@ Mediante la observación se ha determinado que existen dos turnos. El primero es
 La persona a cargo del departamento de administración se ha visto que accede con una funda de portátil, esto cambia totalmente el ataque, en principio se pensaba usar un keylogger para extraer alguna información de interés, sin embargo, el portátil estará conectado a la red, por lo que lo más inteligente es programar un wifi grabber, para extraer la información de las claves wifi y acceder dentro de la red de la empresa cuando no haya nadie desde fuera.
 
 
-**Creación de la estrategia **
+**Creación de la estrategia**
 
 
 En primer lugar, se ha determinado que es necesario la utilización de dos Rubber Ducky, el primero con el keylogger y el segundo será con un script wifi grabber. Tal vez sea posible extraer las claves wifi y sea posible acceder a la red una vez no haya nadie dentro. Esto aumentará las posibilidades de éxito, 
